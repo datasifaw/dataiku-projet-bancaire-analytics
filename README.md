@@ -1,5 +1,5 @@
 
-dataiku-projet-bancaire-analytics :
+dataiku-projet-bancaire-analytics
 
  ## Améliorations du projet
 
