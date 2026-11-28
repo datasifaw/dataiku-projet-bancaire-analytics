@@ -5,7 +5,7 @@ dataiku-projet-bancaire-analytics
 
 Documentation du projet bancaire Dataiku
 
-## Évolution du projet
+## Évolution du projet 
 
 Amélioration de la documentation du projet
 
